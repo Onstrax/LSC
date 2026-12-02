@@ -21,3 +21,14 @@ aún no está disponible; no se inventa ninguna.
 - Las referencias deben ser **correctas en LSC**: pídale a una persona usuaria de LSC que las revise.
   No se generan ni se dibujan de memoria.
 - Archivos pequeños (idealmente < 500 KB cada uno) para que la app cargue rápido en local.
+
+## Fuente de las animaciones de esta versión
+
+Las diez referencias utilizan un personaje ilustrado que reproduce puntos anatómicos
+2D de secuencias etiquetadas de LSC70W. El movimiento entre posiciones se interpola
+para facilitar la observación. El personaje es genérico y los archivos WebM solo muestran la
+ilustración. Cada video presenta una variante de la seña.
+
+Fuente: Jader Alejandro Muñoz Galindez, Leidy Verónica Villota Coral y Rubiel
+Vargas-Canas, [*Speak in Colombian Sign Language: A Dynamic LSC70 Database*, v2](https://data.mendeley.com/datasets/9ssyn8tff5/2),
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

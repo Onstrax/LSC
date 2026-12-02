@@ -53,6 +53,13 @@ inicial usa 2 000 ms de preparación y 1 000 ms de captura, registrados en
 - `release_app.json` registra commit, entorno, versión de imagen y hashes de
   artefactos.
 
+En el equipo de la sustentación, la app se sirve en
+[127.0.0.1:8010](http://127.0.0.1:8010/) con el código integrado en `main` y una
+reconstrucción local de BiLSTM v2 montada desde `artifacts_v2/`. El enlace del
+PowerPoint apunta a ese puerto. La comprobación funcional de navegador y API se
+registra por separado de las métricas de clasificación del corpus y de las
+mediciones de latencia y usabilidad.
+
 ## 4. Medición de latencia (método)
 
 El tiempo integral se mide desde el fin de la ventana de captura (antes de

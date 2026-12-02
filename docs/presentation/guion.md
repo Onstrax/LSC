@@ -1,40 +1,38 @@
 # Guion de demostración · Módulo de aplicación (Juan)
 
-Exposición grupal: 2 de diciembre de 2026, 17:30, diez minutos + cinco de
-preguntas. La parte de aplicación ocupa **cuatro minutos** dentro de los diez
-del grupo. Ensayo grupal de máximo 9 min 30 s. El equipo sube el PPT antes de la
-exposición.
+Exposición grupal el 2 de diciembre de 2026 a las 17:30. El [PowerPoint](sustentacion-lsc-fase2.pptx)
+distribuye **12 minutos de exposición** entre los tres integrantes, seguidos de
+cinco minutos de preguntas. El equipo sube el PPT al Padlet antes de exponer.
 
-> Regla: el **modo real debe ser visible** durante la demo; el respaldo grabado
-> se identifica como tal. Una IA no afirma haber enviado el PPT sin evidencia.
+> Comprueben que el servicio está en **modo real** antes de presentar. Si usan
+> las capturas del anexo, identifíquenlas como registros previos.
 
-## Estructura (4 minutos)
+## Estructura de la sustentación
 
-| Tiempo | Contenido | Nota |
+| Tiempo | Expositor | Contenido |
 | --- | --- | --- |
-| 0:00–0:30 | Problema y alcance: una seña aislada, 10 clases, uso local | Mostrar vocabulario en pantalla |
-| 0:30–1:00 | Arquitectura: navegador → FastAPI → extractor (Ortiz) + modelo (Acosta) | Diagrama de una lámina |
-| 1:00–2:30 | Demo en vivo (modo real): activar cámara, capturar, sugerencia, corregir, repetir | Verificar `check_ready.py` antes |
-| 2:30–3:15 | Estados: mostrar un `retry` (p. ej. sin manos) y la recuperación de error | Guion de recuperación |
-| 3:15–4:00 | Latencia y límites: p95 medido, metas, qué no demuestra el piloto | Cifras desde `reports/app/` |
+| 0:00–3:30 | Daniel Felipe Ortiz Vallejo | Problema, datos y preprocesamiento |
+| 3:30–7:20 | Daniel Alejandro Acosta Avila | Modelos, robustez y resultados del corpus |
+| 7:20–8:10 | Juan Esteban Álvarez García | Arquitectura local e interfaz |
+| 8:10–11:30 | Juan Esteban Álvarez García | Demo en vivo. Consultar «Hola», capturar una seña, confirmar o corregir y provocar una repetición al sacar las manos del encuadre |
+| 11:30–12:00 | Juan Esteban Álvarez García | Conclusiones y evaluación externa pendiente |
 
 ## Puntos a enfatizar
 
 - La sugerencia **no** es una verificación de significado; el vocabulario está
   limitado a diez señas.
 - El sistema separa sugerencia y corrección; no reentrena con el historial.
-- La medición de latencia es de extremo a extremo (fin de captura a texto
-  visible), no solo el tiempo de red.
+- La meta de latencia se refiere al tiempo desde el fin de la captura hasta el
+  texto visible. La medición integral y el piloto formal siguen pendientes.
 
 ## Lista de verificación previa (equipo de exposición)
 
-- [ ] Artefactos montados en `./artifacts` (modelo + `.task`).
-- [ ] `docker compose -f deployment/compose.yaml up --build -d` ejecutado.
-- [ ] `python deployment/check_ready.py` devuelve LISTO en modo real.
-- [ ] Cámara del navegador funcionando en `http://localhost:8000`.
+- [ ] Paquete v2 y archivos `.task` montados en solo lectura.
+- [ ] `python deployment/check_ready.py --url http://127.0.0.1:8010` devuelve LISTO en modo real.
+- [ ] Cámara probada en Chrome en [la demo local](http://127.0.0.1:8010/).
 - [ ] Sin dependencia de Internet para la inferencia.
-- [ ] Video de respaldo disponible y rotulado como grabado.
-- [ ] PPT subido (con evidencia del envío).
+- [ ] Lámina «Dos resultados registrados en modo real» lista como respaldo.
+- [ ] PPT subido al Padlet.
 
 ## Preguntas probables y respuestas breves
 
@@ -42,5 +40,5 @@ exposición.
   conjunto, la sugerencia no es fiable.
 - **¿Guarda las imágenes?** No en operación ordinaria; se procesan de forma
   temporal.
-- **¿Funciona con nuevos usuarios?** La evaluación por señantes no vistos y el
-  piloto externo lo documentan; es una evidencia exploratoria.
+- **¿Funciona con nuevos usuarios?** La prueba interna separó a las personas
+  por conjunto. La exactitud etiquetada con webcam y usuarios externos queda por medir.

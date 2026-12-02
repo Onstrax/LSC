@@ -1,16 +1,56 @@
 {
   "version": 1,
-  "note": "Referencias visuales por seña. 'file' es un archivo de esta carpeta (png, jpg, webp, gif, svg, mp4 o webm). Mientras 'file' sea null, la interfaz muestra que la referencia aún no está disponible. Lea README.md antes de agregar archivos.",
+  "note": "Animaciones a partir de puntos anatómicos de secuencias etiquetadas, con interpolación entre posiciones y un personaje ilustrado.",
   "signs": {
-    "Hola":   { "file": null, "alt": null, "tip": null, "credit": null },
-    "Buenos": { "file": null, "alt": null, "tip": null, "credit": null },
-    "Días":   { "file": null, "alt": null, "tip": null, "credit": null },
-    "Tardes": { "file": null, "alt": null, "tip": null, "credit": null },
-    "Noches": { "file": null, "alt": null, "tip": null, "credit": null },
-    "Yo":     { "file": null, "alt": null, "tip": null, "credit": null },
-    "Nombre": { "file": null, "alt": null, "tip": null, "credit": null },
-    "Años":   { "file": null, "alt": null, "tip": null, "credit": null },
-    "Gustar": { "file": null, "alt": null, "tip": null, "credit": null },
-    "Licor":  { "file": null, "alt": null, "tip": null, "credit": null }
+    "Hola": {
+      "file": "hola.webm",
+      "alt": "La mano sube junto a la frente y se aleja hacia un lado.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    },
+    "Buenos": {
+      "file": "buenos.webm",
+      "alt": "Una mano baja desde la boca hacia la otra mano, colocada frente al torso.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    },
+    "Días": {
+      "file": "dias.webm",
+      "alt": "Las manos se abren y se separan hacia ambos lados del cuerpo.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    },
+    "Tardes": {
+      "file": "tardes.webm",
+      "alt": "Los antebrazos se cruzan frente al torso y una mano se desplaza sobre el otro brazo.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    },
+    "Noches": {
+      "file": "noches.webm",
+      "alt": "Las manos suben a los lados y se acercan por delante del pecho.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    },
+    "Yo": {
+      "file": "yo.webm",
+      "alt": "El dedo índice apunta hacia el propio pecho.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    },
+    "Nombre": {
+      "file": "nombre.webm",
+      "alt": "Ambas manos se acercan frente al torso y los dedos se tocan.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    },
+    "Años": {
+      "file": "anos.webm",
+      "alt": "Una mano se mueve frente al pecho mientras la otra permanece más abajo.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    },
+    "Gustar": {
+      "file": "gustar.webm",
+      "alt": "La mano dominante se mueve cerca de la barbilla y la otra queda frente al abdomen.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    },
+    "Licor": {
+      "file": "licor.webm",
+      "alt": "La mano dominante se acerca a la boca y se inclina hacia arriba.",
+      "credit": "Muñoz Galindez, Villota Coral y Vargas-Canas · LSC70 v2 · CC BY 4.0 · DOI 10.17632/9ssyn8tff5.2"
+    }
   }
 }
