@@ -20,3 +20,17 @@ dist/
 release/
 # Los artefactos NO se copian a la imagen: se montan en solo lectura por compose.
 artifacts/
+
+# El corpus y los datos NUNCA entran al contexto de build
+LSC70/
+Speak in Colombian Sign Language*/
+artifacts/
+.github/
+*.keras
+
+# Modelo v2 (se monta, no se hornea) y capturas de diagnostico con rostros: nunca al contexto de build
+artifacts_v2/
+# Carpetas de diagnostico (contienen rostros). Nombres de CARPETA exactos: un comodin como `debug_dump*` tambien
+# excluiria api/debug_dump.py (codigo que el Dockerfile necesita) porque Docker ignora la barra final.
+**/debug_dump
+**/debug_dump_*
